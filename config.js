@@ -6,7 +6,7 @@
 var SIGNIN_CONFIG = {
   clientId: '690254224972-g54278l8n1ct517j01et468do4fp4gja.apps.googleusercontent.com',
   appUrls: [
-    '__SANDBOX_DEPLOYMENT_URL__'
+    'https://script.google.com/macros/s/AKfycbyDz4IfT4xiqR9VoXrTHc66SrIxgiS8ZYY-WhPvSQPRH4uDEKvaVv_JxOs6TSugQjFP/exec'
   ],
   /* Used by index-next.html only; index.html ignores them. */
   signInWaitMs: 3000,
